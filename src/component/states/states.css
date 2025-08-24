@@ -1,0 +1,46 @@
+
+
+/* Status container  */
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.stat-box {
+  width: 80%;
+  display: flex;
+  justify-content: space-around;
+  gap: 100px;
+  background-color: white;
+  padding: 40px 80px;
+  border-radius: 12px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.stat p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+
+@media screen and (max-width: 900px) {
+  .stat-box{
+    padding: 20px 40px;
+    gap: 50px;
+  }
+}

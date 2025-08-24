@@ -1,0 +1,76 @@
+
+/* location  */
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.map-wrapper iframe {
+  border: none;
+  width: 100%;
+  height: 450px;
+}
+
+.info-card {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  font-weight: 100;
+  padding: 5px 15px;
+  width: 350px;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  display: flex;
+}
+
+.info-card h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.info-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.info-card .rating span{
+  color: #e47700;
+}
+.info-card .rating a{
+  text-decoration: none;
+  color: #1a73e8;
+}
+.larger-view{
+  color: #1a73e8;
+  text-decoration: none;
+  font-size: 15px;
+}
+.larger-view:hover{
+  text-decoration: underline;
+}
+.direction-btn {
+  margin-top: 8px;
+  padding:  12px;
+  background-color: #1a73e8;
+  color: white;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.map-wrapper a{
+  transform: translatey(10px);
+  width: 90px;
+  height: 50px;
+  border-radius: 2px;
+}
+
+.direction-btn:hover {
+  background-color: #1558b0;
+}
